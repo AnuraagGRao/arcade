@@ -138,9 +138,7 @@ class ArcadeUI {
     if (!btn) return;
 
     const updateLabel = () => {
-      btn.innerHTML = this.isMuted 
-        ? '<span>🔇</span> SFX: OFF' 
-        : '<span>🔊</span> SFX: ON';
+      btn.textContent = this.isMuted ? "SFX: Off" : "SFX: On";
     };
     updateLabel();
 
@@ -155,7 +153,7 @@ class ArcadeUI {
   }
 
   bindHoverSounds() {
-    const interactive = document.querySelectorAll('.game-card, .btn-launch, .btn-repo, .track-item');
+    const interactive = document.querySelectorAll('.btn-launch, .btn-repo, .track-item');
     interactive.forEach(el => {
       el.addEventListener('mouseenter', () => this.playBlip());
     });
