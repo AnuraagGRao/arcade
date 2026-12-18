@@ -3,264 +3,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arcade // Anuraag Rao Virtual Arcadia</title>
-  <meta name="description" content="Experimental web game lab by Anuraag Rao featuring custom canvas renderers, relativistic N-body orbital physics, and roguelite survivor engines.">
-  <meta name="keywords" content="Anuraag Rao, Arcade, Web Games, Roguelite, Relativistic Physics, Canvas Games, Indie Games">
-  <meta property="og:title" content="Arcade // Anuraag Rao Game Lab">
-  <meta property="og:description" content="Play custom canvas games, survivor roguelites, and deep-space orbital simulators built by Anuraag Rao.">
+  <title>Arcade — Anuraag Rao</title>
+  <meta name="description" content="Browser games by Anuraag Rao: Companion Protocol, Orbit Drift, Re:Start A:Gain?, and Tetra Overflow Ultra.">
+  <meta name="keywords" content="Anuraag Rao, Arcade, Web Games, Companion Protocol, Orbit Drift, Re:Start Again, Tetra Overflow">
+  <meta property="og:title" content="Arcade — Anuraag Rao">
+  <meta property="og:description" content="Play browser games by Anuraag Rao.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcade.anuraaggrao.com/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%23030712%22/><path d=%22M8 16h16M16 8v16%22 stroke=%22%2306b6d4%22 stroke-width=%224%22 stroke-linecap=%22round%22/></svg>">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <!-- Starfield Canvas -->
   <canvas id="starfield"></canvas>
-  <div class="grid-overlay"></div>
-  <div class="scanlines"></div>
 
   <div class="arcade-container">
-    <!-- Top Navigation -->
     <header class="arcade-nav">
       <a href="https://anuraaggrao.com" class="brand-badge">
-        <div class="brand-logo-icon">🕹️</div>
-        <div class="brand-title">ARCADE // <span>ANURAAG RAO</span></div>
+        <span class="brand-title">Arcade <span>by Anuraag Rao</span></span>
       </a>
 
       <nav class="nav-links">
-        <a href="https://anuraaggrao.com" class="nav-link">PORTFOLIO ↗</a>
-        <a href="https://music.anuraaggrao.com" class="nav-link">MUSIC VAULT ↗</a>
-        <a href="https://status.anuraaggrao.com" class="nav-link">SYSTEM STATUS ↗</a>
-        <button id="audioToggle" class="audio-toggle-btn" title="Toggle Synthesized SFX">
-          <span>🔊</span> SFX: ON
-        </button>
+        <a href="https://anuraaggrao.com" class="nav-link">Portfolio ↗</a>
+        <a href="https://music.anuraaggrao.com" class="nav-link">Music ↗</a>
+        <a href="https://status.anuraaggrao.com" class="nav-link">Status ↗</a>
+        <button id="audioToggle" class="audio-toggle-btn" type="button">SFX: On</button>
       </nav>
     </header>
 
-    <!-- Hero Section -->
     <section class="hero">
-      <div class="hero-pill">VIRTUAL ARCADIA // RELEASE V2.4</div>
-      <h1 class="hero-title">
-        EXPERIMENTAL <span class="hero-gradient">GAME LAB</span>
-      </h1>
+      <h1 class="hero-title">Browser games by <span class="hero-accent">Anuraag Rao</span></h1>
       <p class="hero-subtitle">
-        Custom canvas renderers, relativistic N-body orbital gravity wells, and bullet-heaven guardian familiars — built from scratch with pure Web standards and original synthesizers.
+        Four small games built with canvas, Web Audio, and physics. Play in the browser, no install needed.
       </p>
-
-      <div class="hero-stats">
-        <div class="hero-stat-item">
-          <span class="hero-stat-number">4</span>
-          <span class="hero-stat-label">Active Titles</span>
-        </div>
-        <div class="hero-stat-item">
-          <span class="hero-stat-number">4</span>
-          <span class="hero-stat-label">Original Tracks</span>
-        </div>
-        <div class="hero-stat-item">
-          <span class="hero-stat-number">0</span>
-          <span class="hero-stat-label">Bloatware / Engines</span>
-        </div>
-        <div class="hero-stat-item">
-          <span class="hero-stat-number">60+</span>
-          <span class="hero-stat-label">FPS Native Canvas</span>
-        </div>
-      </div>
     </section>
 
-    <!-- Games Showcase Grid -->
     <main class="games-grid">
-      <!-- Game 1: Companion Protocol -->
       <article class="game-card card-companion">
-        <div class="card-header">
-          <span class="card-badge">SURVIVOR ROGUELITE</span>
-          <div class="card-icon">⚔️</div>
-        </div>
-
         <div class="card-body">
+          <div class="card-meta">Survivor roguelite · companion.anuraaggrao.com</div>
           <h2 class="card-title">Companion Protocol</h2>
-          <div class="card-domain">companion.anuraaggrao.com ↗</div>
           <p class="card-desc">
-            Edge protocol survivor roguelite where human operators are mortal, but guardian familiars (Koji, Mochi, Kai) are immortal anomalies orbiting with neural tethers, autonomous railguns, and quantum pulses.
+            Pick an operator and an immortal guardian. Guardians orbit and fight on their own while you dash, clear waves, collect upgrades, and evolve your weapon.
           </p>
-
           <div class="card-features">
-            <span class="feature-pill">3 Mortal Operators</span>
-            <span class="feature-pill">3 Immortal Guardians</span>
-            <span class="feature-pill">Emotional Retry Modal</span>
-            <span class="feature-pill">Lofi + Synthwave BGM</span>
-            <span class="feature-pill">Custom Master Volume</span>
+            <span class="feature-pill">3 operators</span>
+            <span class="feature-pill">3 guardians</span>
+            <span class="feature-pill">Weapon evolutions</span>
+            <span class="feature-pill">Kill-streak bonus</span>
+            <span class="feature-pill">Pixel-art sprites</span>
+            <span class="feature-pill">Touch joystick</span>
           </div>
         </div>
 
         <div class="card-footer">
-          <a href="https://companion.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">
-            <span>Play Live</span>
-            <span>↗</span>
-          </a>
-          <a href="https://github.com/AnuraagGRao/companion-protocol" class="btn-repo" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
-            Source ↗
-          </a>
+          <a href="https://companion.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">Play</a>
+          <a href="https://github.com/AnuraagGRao/companion-protocol" class="btn-repo" target="_blank" rel="noopener noreferrer">Source ↗</a>
         </div>
       </article>
 
-      <!-- Game 2: Orbit Drift -->
       <article class="game-card card-orbit">
-        <div class="card-header">
-          <span class="card-badge">RELATIVISTIC SIMULATOR</span>
-          <div class="card-icon">🪐</div>
-        </div>
-
         <div class="card-body">
+          <div class="card-meta">Space physics · orbit.anuraaggrao.com</div>
           <h2 class="card-title">Orbit Drift</h2>
-          <div class="card-domain">orbit.anuraaggrao.com ↗</div>
           <p class="card-desc">
-            Deep-space trajectory simulator navigating multi-body gravitational wells, binary pulsar hazards, relativistic wormholes, and relic crystals using an RK4 numerical physics integrator.
+            Slingshot a probe through gravity wells, pulsars, and wormholes across 10 campaign missions in 4 sectors, plus endless Odyssey runs and seeded levels. Saved star ratings track your best clears.
           </p>
-
           <div class="card-features">
-            <span class="feature-pill">320-Step Trajectory Aiming</span>
-            <span class="feature-pill">8 Campaign Sectors</span>
-            <span class="feature-pill">Infinite Procedural Seeds</span>
-            <span class="feature-pill">Celestial Drone DSP</span>
-            <span class="feature-pill">Dynamic Master Volume</span>
+            <span class="feature-pill">Trajectory preview</span>
+            <span class="feature-pill">10 missions · 4 sectors</span>
+            <span class="feature-pill">Star ratings saved</span>
+            <span class="feature-pill">Endless Odyssey</span>
+            <span class="feature-pill">Pixel-art probe &amp; relics</span>
+            <span class="feature-pill">RCS thruster flame</span>
           </div>
         </div>
 
         <div class="card-footer">
-          <a href="https://orbit.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">
-            <span>Play Live</span>
-            <span>↗</span>
-          </a>
-          <a href="https://github.com/AnuraagGRao/orbital-gravity" class="btn-repo" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
-            Source ↗
-          </a>
+          <a href="https://orbit.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">Play</a>
+          <a href="https://github.com/AnuraagGRao/orbital-gravity" class="btn-repo" target="_blank" rel="noopener noreferrer">Source ↗</a>
         </div>
       </article>
 
-      <!-- Game 3: Tetra Overflow Ultra -->
       <article class="game-card card-tetra">
-        <div class="card-header">
-          <span class="card-badge">ARCADE PUZZLE</span>
-          <div class="card-icon">🕹️</div>
-        </div>
-
         <div class="card-body">
+          <div class="card-meta">Arcade puzzle · tetra.anuraaggrao.com</div>
           <h2 class="card-title">Tetra Overflow Ultra</h2>
-          <div class="card-domain">tetra.anuraaggrao.com ↗</div>
           <p class="card-desc">
-            Tactile, mobile-first arcade puzzle engine featuring custom touch drag/flick gestures, progressive Zodiac level challenges, fluid matrix particle drops, and signature time-dilation Zone mechanics.
+            Mobile-first arcade puzzle game with drag and flick controls, progressive level challenges, particle effects, and time-dilation Zone mechanics.
           </p>
-
           <div class="card-features">
-            <span class="feature-pill">Mobile-First Gesture Engine</span>
-            <span class="feature-pill">Zodiac Level Progression</span>
-            <span class="feature-pill">Time-Dilation Zone</span>
-            <span class="feature-pill">Retro Chiptune DSP</span>
-            <span class="feature-pill">PWA Offline Support</span>
+            <span class="feature-pill">Touch gestures</span>
+            <span class="feature-pill">Level progression</span>
+            <span class="feature-pill">Time-dilation Zone</span>
+            <span class="feature-pill">Chiptune audio</span>
+            <span class="feature-pill">Offline support</span>
           </div>
         </div>
 
         <div class="card-footer">
-          <a href="https://tetra.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">
-            <span>Play Live</span>
-            <span>↗</span>
-          </a>
-          <a href="https://github.com/AnuraagGRao/tetra-overflow" class="btn-repo" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
-            Source ↗
-          </a>
+          <a href="https://tetra.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">Play</a>
+          <a href="https://github.com/AnuraagGRao/tetra-overflow" class="btn-repo" target="_blank" rel="noopener noreferrer">Source ↗</a>
         </div>
       </article>
 
-      <!-- Game 4: Re:Start A:Gain? -->
       <article class="game-card card-restart">
-        <div class="card-header">
-          <span class="card-badge">PRECISION MASOCORE</span>
-          <div class="card-icon">⚡</div>
-        </div>
-
         <div class="card-body">
+          <div class="card-meta">Precision platformer · restart.anuraaggrao.com</div>
           <h2 class="card-title">Re:Start A:Gain?</h2>
-          <div class="card-domain">restart.anuraaggrao.com ↗</div>
           <p class="card-desc">
-            2D precision masocore platformer inspired by Kaizo Trap featuring zero-inertia kinematics, 8-way air dash with 40ms freeze-frame hit-stop, wall-kicking, procedural Web Audio DSP, and a &lt;120ms instant respawn flow state.
+            A short precision platformer with zero-inertia movement, wall kicks, and an 8-way air dash. Now with pixel-art sprites, touch controls on mobile, and saved best runs.
           </p>
-
           <div class="card-features">
-            <span class="feature-pill">Zero-Inertia Movement</span>
-            <span class="feature-pill">8-Way Air Dash (Hit-Stop)</span>
-            <span class="feature-pill">Variable Jump + Coyote Time</span>
-            <span class="feature-pill">Procedural Web Audio DSP</span>
-            <span class="feature-pill">&lt;120ms Flow Respawn</span>
+            <span class="feature-pill">Zero-inertia movement</span>
+            <span class="feature-pill">8-way air dash</span>
+            <span class="feature-pill">Pixel-art sprites</span>
+            <span class="feature-pill">Touch controls</span>
+            <span class="feature-pill">Instant respawn</span>
+            <span class="feature-pill">Best run records</span>
           </div>
         </div>
 
         <div class="card-footer">
-          <a href="https://restart.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">
-            <span>Play Live</span>
-            <span>↗</span>
-          </a>
-          <a href="https://github.com/AnuraagGRao/restart-again" class="btn-repo" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
-            Source ↗
-          </a>
+          <a href="https://restart.anuraaggrao.com" class="btn-launch" target="_blank" rel="noopener noreferrer">Play</a>
+          <a href="https://github.com/AnuraagGRao/restart-again" class="btn-repo" target="_blank" rel="noopener noreferrer">Source ↗</a>
         </div>
       </article>
     </main>
 
-    <!-- Original Soundtracks Section -->
     <section class="soundtrack-banner">
       <div class="soundtrack-header">
-        <h3 class="soundtrack-title">
-          <span>🎧</span> ORIGINAL ARCADE SOUNDTRACKS
-        </h3>
-        <a href="https://music.anuraaggrao.com" class="nav-link" target="_blank" rel="noopener noreferrer">
-          OPEN IN MUSIC VAULT ↗
-        </a>
+        <h2 class="soundtrack-title">Soundtracks</h2>
+        <a href="https://music.anuraaggrao.com" class="nav-link" target="_blank" rel="noopener noreferrer">Open Music Vault ↗</a>
       </div>
 
       <div class="soundtrack-tracks">
         <div class="track-item">
           <div class="track-info">
             <div class="track-name">Midnight at the Bamboo Gate</div>
-            <div class="track-genre">Neo-Tokyo Lofi // 86 BPM</div>
-            <div class="track-game">Companion Protocol (Lobby Theme)</div>
+            <div class="track-genre">Neo-Tokyo lofi · 86 BPM</div>
+            <div class="track-game">Companion Protocol — lobby theme</div>
           </div>
-          <span>🎵</span>
         </div>
 
         <div class="track-item">
           <div class="track-info">
             <div class="track-name">Turbo Arcade Runner</div>
-            <div class="track-genre">Synthwave Electro // 130 BPM</div>
-            <div class="track-game">Companion Protocol (Wave Combat)</div>
+            <div class="track-genre">Synthwave · 130 BPM</div>
+            <div class="track-game">Companion Protocol — wave combat</div>
           </div>
-          <span>⚡</span>
         </div>
 
         <div class="track-item">
           <div class="track-info">
             <div class="track-name">Hardline Extraction</div>
-            <div class="track-genre">Darksynth Breakbeat // 144 BPM</div>
-            <div class="track-game">Companion Protocol (Boss Overdrive)</div>
+            <div class="track-genre">Darksynth · 144 BPM</div>
+            <div class="track-game">Companion Protocol — boss overdrive</div>
           </div>
-          <span>🔥</span>
         </div>
 
         <div class="track-item">
           <div class="track-info">
             <div class="track-name">Orbiting the Pale Star</div>
-            <div class="track-genre">Ambient Deep Space // 60 BPM</div>
-            <div class="track-game">Orbit Drift (Celestial Flight)</div>
+            <div class="track-genre">Ambient · 60 BPM</div>
+            <div class="track-game">Orbit Drift — flight theme</div>
           </div>
-          <span>🌌</span>
         </div>
       </div>
     </section>
 
-    <!-- Footer -->
     <footer class="arcade-footer">
-      <div>DESIGNED & CODED BY ANURAAG GOPINATH RAO · OPERATING WITH KEI</div>
+      <div>Designed and coded by Anuraag Rao</div>
       <div>
-        <a href="https://anuraaggrao.com">anuraaggrao.com</a> · 
+        <a href="https://anuraaggrao.com">anuraaggrao.com</a> ·
         <a href="https://github.com/AnuraagGRao">github.com/AnuraagGRao</a>
       </div>
     </footer>
