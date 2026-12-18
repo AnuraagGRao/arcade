@@ -185,6 +185,10 @@ body {
   --card-accent: #ff4655;
 }
 
+.card-party {
+  --card-accent: #ec4899;
+}
+
 .card-body {
   display: flex;
   flex-direction: column;
